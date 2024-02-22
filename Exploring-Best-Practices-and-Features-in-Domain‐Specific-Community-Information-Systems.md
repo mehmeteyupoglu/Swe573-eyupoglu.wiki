@@ -1,4 +1,4 @@
-# [Reddit](https://www.reddit.com/) ![reddit-logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.logo.wine%2Flogo%2FReddit&psig=AOvVaw2bFDkBiaKzisQ3Yl00Ykt6&ust=1708702386530000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJjp6seiv4QDFQAAAAAdAAAAABAE)
+# [Reddit](https://www.reddit.com/)![reddit-logo](https://download.logo.wine/logo/Reddit/Reddit-Logo.wine.png)
 * Communities are organized under certain topic or community name. Examples: _r/gaming_, _r/business_, _r/AskReddit_. This feature has a special name called **subreddit**. 
 * The system also has an upvote system which keeps the hot topics on top of the user interface. This allows the system to keep more audience within the system.
 * The system automatically sorts the content by certain parameters such as country, view type, etc.
