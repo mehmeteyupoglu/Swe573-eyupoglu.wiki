@@ -25,7 +25,7 @@
 * The communities have independent groups called "communities"
 * Also similar to other analyzed platforms, X has a feature in which a user could find what they look for
 
-## Elicitation questions to the client
+# Elicitation questions to the client
 The questions are assumed to be directed to the client, possibly in an interview.
 * How do you envision the community organization ? Under a tag, page, category, topic?
 * How do you plan to engage the community members within your system ?
