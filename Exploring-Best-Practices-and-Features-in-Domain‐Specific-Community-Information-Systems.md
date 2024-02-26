@@ -19,7 +19,7 @@
 * The system intelligently records the topics that a user mostly interact with so that in the future it suggests topics or communities based on this information
 * The system allows users to interact with each other in private messages or as friends. This helps the system retain the current users.
 
-## [X](https://www.twitter.com/)
+## [Twitter](https://www.twitter.com/)
 * Similar to Facebook, X has a user-centric and topic-centric functionality 
 * Topics are designed dynamically with hashtags
 * The communities have independent groups called "communities"
