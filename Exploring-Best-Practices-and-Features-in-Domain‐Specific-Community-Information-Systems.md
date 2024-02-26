@@ -31,13 +31,10 @@ The questions are assumed to be directed to the client, possibly in an interview
 * How do you plan to engage the community members within your system ?
 * How do you plan to keep the engaged community members for a long period ?
 * How do you plan to help the user to sort content ? What parameters do you have in mind ?
-* What would be the main functionalities of the system ? Would you include 
-
-_1. searching communities, topics, members, posts_
+* What would be the main functionalities of the system ? Would you include _1. searching communities, topics, members, posts_
 _2. posting_
 _3. commenting under a post_
 _4. etc _
-
 * Do you want it to be mobile-first system ?
 * How do you envision the search and navigation within the system ?
 * How do you envision the content display ?
