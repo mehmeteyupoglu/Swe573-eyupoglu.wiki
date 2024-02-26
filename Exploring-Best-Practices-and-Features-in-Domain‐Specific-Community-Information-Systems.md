@@ -25,16 +25,49 @@
 * The communities have independent groups called "communities"
 * Also similar to other analyzed platforms, X has a feature in which a user could find what they look for
 
-# Elicitation questions to the client
-The questions are assumed to be directed to the client, possibly in an interview.
-* How do you envision the community organization ? Under a tag, page, category, topic?
-* How do you plan to engage the community members within your system ?
-* How do you plan to keep the engaged community members for a long period ?
-* How do you plan to help the user to sort content ? What parameters do you have in mind ?
-* What would be the main functionalities of the system ? Would you include _1. searching communities, topics, members, posts_
-_2. posting_
-_3. commenting under a post_
-_4. etc _
-* Do you want it to be mobile-first system ?
-* How do you envision the search and navigation within the system ?
-* How do you envision the content display ?
+# Elicitation Questions to the Client
+
+### Community Organization:
+1. **How do you envision the community organization within your system?**
+    - **Tags, Pages, Categories, or Topics:** Could communities be organized using tags, dedicated pages, categories, or specific topics?
+    - **Hierarchical or Flat Structure:** Would you prefer a hierarchical structure or a flat organization for communities?
+
+2. **Are there specific features or strategies you plan to use to engage community members within your system?**
+    - **Interactive Features:** Do you plan to incorporate interactive features such as polls, quizzes, or live sessions?
+    - **Rewards and Recognition:** Are there plans for a rewards system or recognition for active community members?
+    - **Community Events:** Will there be events or challenges to foster engagement?
+
+3. **How do you intend to maintain engagement and retain community members over an extended period?**
+    - **Content Strategy:** Is there a content strategy in place to regularly provide valuable and interesting content?
+    - **Communication Channels:** Are there planned communication channels like newsletters, notifications, or forums for discussions?
+    - **Feedback Mechanisms:** Will there be mechanisms for collecting feedback and suggestions from community members?
+
+### Content Sorting:
+4. **How would you like users to sort and filter content within the system?**
+    - **Sorting Parameters:** Are there specific sorting parameters in mind, such as popularity, recency, or relevance?
+    - **Customizable Filters:** Would users be able to customize filters based on their preferences?
+    - **Algorithmic Recommendations:** Do you foresee the system providing algorithmic recommendations based on user behavior?
+
+### Main System Functionalities:
+5. **What are the key functionalities you envision for the system?**
+    - **Search Functionalities:** Is there a need for robust search functionalities for communities, topics, members, and posts?
+    - **Interactive Features:** Would you include features for posting content, commenting under posts, and engaging in discussions?
+    - **User-generated Content:** Is there a plan to allow users to create and share content, fostering a sense of community contribution?
+
+6. **Regarding the system's design, would you prefer a mobile-first approach?**
+    - **Responsive Design:** Should the system be optimized for mobile use with responsive design principles?
+    - **Native Applications:** Do you foresee the need for native mobile applications for enhanced user experience?
+
+### Search and Navigation:
+7. **How do you envision users searching for and navigating through the system?**
+    - **Search Mechanisms:** Are you considering features like search bars, filters, or tags for efficient content discovery?
+    - **Navigation Structure:** Do you prefer a hierarchical navigation structure or a flat, user-friendly layout?
+    - **User Personalization:** Is there a vision for personalizing the user's navigation experience based on their preferences?
+
+### Content Display:
+8. **In terms of content display, what is your ideal vision for the system's UI?**
+    - **View Options:** Should users have the option to choose between grid or list views?
+    - **Featured Content:** Would you like to highlight specific content through featured sections or hero banners?
+    - **Media-centric Design:** Is the presentation of content more image-centric or text-centric?
+
+These questions aim to uncover specific details about the client's expectations and vision for the community information system, covering organizational aspects, engagement strategies, functional requirements, and the overall user experience.
