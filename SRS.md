@@ -43,6 +43,7 @@ The requirements will be based on the following main functionalities
 * The user shall see random posts from communities available in the system in the first login
 * The user shall be prompted to be a part of the community or post content in the first login
 * The user shall see random communities with the number of members indicated
+* The user shall see a blend of most active and most recent communities
 
 ## abuse report
 * The user shall report an abuse to the moderators if such is the case
