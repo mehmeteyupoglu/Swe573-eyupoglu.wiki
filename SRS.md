@@ -41,6 +41,8 @@ The requirements will be based on the following main functionalities
 * The user shall see random posts from communities available in the system in the first login
 * The user shall be prompted to be a part of the community or post content in the first login
 * The user shall see random communities with the number of members indicated
+* The system must have a default template with the following fields: title, description, image
+* The moderator shall be able to create post template with custom fields like location, link, etc.
 
 ## abuse report
 * The user shall report an abuse to the moderators if such is the case
