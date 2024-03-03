@@ -52,6 +52,7 @@ The requirements will be based on the following main functionalities
 * The user shall see random communities with the number of members indicated
 * The user shall see a blend of most active and most recent communities
 * The user shall be able to filter communities by most crowded, most recent, recently active, private/public etc.
+* Upvoting and downvoting shall be active for posts
 
 ## abuse report
 * The user shall report an abuse to the moderators if such is the case
