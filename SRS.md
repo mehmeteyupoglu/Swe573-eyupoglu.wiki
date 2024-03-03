@@ -34,6 +34,7 @@ The requirements will be based on the following main functionalities
 * The user must transfer ownership before they delete their account
 * The owner and the moderator shall be able to remove a community member if the community member does not comply with the community rules
 * The owner and the moderator shall be able to assign moderator role to various members
+* If the user is the only member of the community, then they shall be able to delete the community
 
 ## content posting
 * The user shall be able to post content
