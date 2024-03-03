@@ -43,6 +43,8 @@ The requirements will be based on the following main functionalities
 * The system must have a default template with the following fields: title, description, image
 * The moderator shall be able to create post template with custom fields like location, link, etc.
 * The posts must also have tags or labels
+* The user shall be able to edit their posts
+* The edited post shall have an indication
 
 ## content display
 * The user shall see random posts from communities available in the system in the first login
