@@ -41,6 +41,7 @@ The requirements will be based on the following main functionalities
 * The user must be the member of the community to post under that community
 * The system must have a default template with the following fields: title, description, image
 * The moderator shall be able to create post template with custom fields like location, link, etc.
+* The posts must also have tags or labels
 
 ## content display
 * The user shall see random posts from communities available in the system in the first login
