@@ -21,10 +21,13 @@ The requirements will be based on the following main functionalities
 * The user shall logout once they want to shut down the system
 
 ## community creation
-* The user shall be able to create community with the following information: _community name, short description, community picture, rules_ 
+* The user shall be able to create community with the following information: _community name, short description, community picture, rules, creation date_ 
 * The user shall invite other users
 * The user shall be able to get invitations in their profile
 * The user shall be able to accept/decline invitations
+* The community must have either public or private
+* Private communities shall not expose the names of community members, posts, comments. 
+* Private communities shall display title, description, number of community members, creation date, last active
 
 ## community moderation
 * The user must be the owner of the community they created
@@ -44,6 +47,7 @@ The requirements will be based on the following main functionalities
 * The user shall be prompted to be a part of the community or post content in the first login
 * The user shall see random communities with the number of members indicated
 * The user shall see a blend of most active and most recent communities
+* The user shall be able to filter communities by most crowded, most recent, recently active, private/public etc.
 
 ## abuse report
 * The user shall report an abuse to the moderators if such is the case
