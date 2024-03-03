@@ -51,3 +51,4 @@ The requirements will be based on the following main functionalities
 
 ## search and navigation
 * The user shall search for posts, communities
+* The user shall filter by certain categories like post title, post description, post date, community name, community members
