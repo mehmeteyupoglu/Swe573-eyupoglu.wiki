@@ -1,0 +1,13 @@
+# Mockups
+![1](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/eac18b86-7a62-4cbf-9efb-9d849ae729f0)
+![2](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/27081d67-4d4f-4ae2-8a65-1905f427ab21)
+![3](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/24af1f8f-64f3-4ced-bf6a-de12647b51f5)
+![4](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/b8e27bef-7638-47ff-8576-80e52689dbb3)
+![5](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/a00e1057-43e3-4c2f-9239-6d87eb85913d)
+![6](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/75458c66-446f-4c44-acae-2dbe4a49e939)
+![7](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/bc685bfc-2639-4008-903f-fa32425c4c0a)
+![8](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/3373263f-4b94-45eb-aca3-81d04ca892d7)
+![9](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/6179e195-a053-4959-98d8-aeff9eeb1b68)
+![10](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/039ac2e6-cc78-43f8-bcc5-0ddbdb5a8f1a)
+![11](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/943f929d-6aad-475f-b04b-cf3444437e2a)
+![12](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/0e8700db-ad12-4ef1-9661-6776d7809963)
