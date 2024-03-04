@@ -1,4 +1,3 @@
-# Mockups
 ![1](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/eac18b86-7a62-4cbf-9efb-9d849ae729f0)
 ![2](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/27081d67-4d4f-4ae2-8a65-1905f427ab21)
 ![3](https://github.com/mehmeteyupoglu/Swe573-eyupoglu/assets/59320966/24af1f8f-64f3-4ced-bf6a-de12647b51f5)
