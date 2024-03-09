@@ -55,7 +55,7 @@ _Mehmet is registered and authenticated on the community platform._
 2. _Intrigued by the discussions and recommendations, Mehmet decides to explore the "Bookworm Haven" community._
 3. _Within the community page, Mehmet finds a "Join" button, indicating that the community is open for new members._
 4. _Mehmet clicks on the "Join" button._
-5. _If required, Mehmet confirms his decision to join the community._
+5. _Since the community is public, Mehmet joins the community._
 6. _Upon successful confirmation, Mehmet is now a member of the "Bookworm Haven" community._
 
 **Postconditions:**
