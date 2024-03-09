@@ -139,3 +139,35 @@ _Ayse and her friends now have a dedicated space on the platform where they can 
 **Errors:**
 - If there is a technical issue during the join process, Şahin sees an error message and can try again.
 - If the community he joins is not as expected, Şahin can leave and search for a more suitable one.
+
+### User Scenario: Managing Reported Content as a Community Moderator
+
+**Actor:** Selin (35 y.o., Community Moderator)
+
+**Goal:** Selin, as a community moderator, needs to address and take appropriate action on a reported person within her community.
+
+**Context:**
+Selin, a 35-year-old community moderator, is responsible for maintaining a positive and respectful environment within her community. A community member has reported another person for violating community guidelines, and Selin needs to investigate the report and take necessary actions to ensure a safe and welcoming space for all members.
+
+**Preconditions:**
+Selin is logged into the platform and has moderator privileges for the community.
+
+**Steps:**
+1. Selin receives a notification about a reported person in the community named "Healthy Living Enthusiasts."
+2. She navigates to the community's moderation dashboard, where reported content and users are managed.
+3. Selin reviews the details of the report, including the reported person's comments and interactions that prompted the report.
+4. After careful consideration, Selin decides that the reported person's behavior indeed violates community guidelines.
+5. She selects the reported person's profile and accesses moderation options.
+6. Selin chooses to remove the reported person from the community, sending a notification to the user explaining the moderation action.
+7. As an additional step, Selin communicates with the reporting member to acknowledge the action taken and provide any necessary follow-up information.
+
+**Postconditions:**
+The reported person is removed from the "Healthy Living Enthusiasts" community, ensuring a safe and respectful environment for other members. Selin maintains transparency by notifying both the reported person and the reporting member about the outcome of the moderation action.
+
+**Alternative Paths:**
+- If the reported person's actions are deemed less severe, Selin may issue a warning or temporary suspension instead of an immediate removal.
+- In cases where the reported content requires further investigation, Selin may collaborate with other moderators or escalate the issue to platform administrators.
+
+**Errors:**
+- If there is a technical issue during the moderation process, Selin sees an error message and reports the issue to the platform's support team.
+- If the reported person disputes the action taken, Selin engages in a constructive dialogue to address concerns and gather more context if needed.
