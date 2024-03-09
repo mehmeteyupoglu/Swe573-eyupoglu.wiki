@@ -4,6 +4,7 @@ The requirements will be based on the following main functionalities
 - registration
 - authentication
 - community creation
+- joining community
 - community moderation
 - content posting
 - content display
@@ -28,6 +29,12 @@ The requirements will be based on the following main functionalities
 * The community must have either public or private
 * Private communities shall not expose the names of community members, posts, comments. 
 * Private communities shall display title, description, number of community members, creation date, last active
+
+## joining community
+* If the community is private, the join request for a user shall be sent to the moderator
+* Moderator shall approve or decline join requests
+* Moderator shall be notified via email about the pending requests
+* If there are pending requests for over a week, then they shall be approved automatically
 
 ## community moderation
 * The user must be the owner of the community they created
