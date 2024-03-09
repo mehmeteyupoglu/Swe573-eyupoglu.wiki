@@ -71,3 +71,39 @@ _Mehmet now has access to the discussions, events, and updates within the "Bookw
 
 **Notes:**
 _This scenario focuses on Mehmet's interest in joining a specific community related to book clubs. It highlights the user's decision-making process and the steps involved in becoming a member of the community._
+
+### User Scenario: Creating a Study Community for College Exam Preparation
+
+**Title:**
+_Creating a Study Community for College Exam Preparation_
+
+**Actor:**
+_Ayse (16 y.o., Female, High School Student)_
+
+**Goal:**
+_Ayse and her friends want to create a study community on a platform where they can collaborate and prepare for their upcoming college exams._
+
+**Context:**
+_Ayse, a 16-year-old high school student, is actively preparing for her college exams. She and her friends are seeking a platform where they can create a dedicated study community to support each other during the preparation process._
+
+**Preconditions:**
+_Ayse and her friends are registered and authenticated on the community platform._
+
+**Steps:**
+1. _Ayse logs into the community platform and navigates to the "Create Community" section._
+2. _She provides a name for the community, such as "Exam Prep Squad," and selects relevant tags like "College Exams" and "Study Group."_
+3. _Ayse writes a brief description of the community, outlining its purpose and inviting friends to join for collaborative exam preparation._
+4. _She configures the community settings, making it private to ensure only invited members can join._
+5. _Ayse adds her friends to the community by sending invitations through the platform._
+6. _Once the invitations are accepted, Ayse and her friends become members of the "Exam Prep Squad" community._
+
+**Postconditions:**
+_Ayse and her friends now have a dedicated space on the platform where they can collaborate, share resources, and support each other in preparing for their college exams._
+
+**Alternative Paths:**
+- _If Ayse wants to make the community public, she can adjust the privacy settings during the community creation process._
+- _In case Ayse encounters any issues with inviting friends, she may troubleshoot or resend invitations._
+
+**Errors:**
+- _If there is a technical issue during the community creation process, Ayse sees an error message and can try again._
+- _If the community name is already taken, Ayse receives a prompt to choose a unique name._
