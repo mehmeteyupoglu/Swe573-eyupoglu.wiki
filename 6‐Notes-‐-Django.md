@@ -16,7 +16,7 @@ python3 -m venv .venv
 ## 2. Activate the Virtual Environment
 
 ```bash
-source .venv/bin/activate  # Linux/macOS
+source . .venv/bin/activate  # Linux/macOS
 .venv\Scripts\activate.bat  # Windows
 ```
 
