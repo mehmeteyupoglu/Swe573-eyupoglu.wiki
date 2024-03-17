@@ -57,5 +57,5 @@ Other concepts to consider for development
 * mysql connection
 * rest_framework response
 * rest_framework decorators
-* python interpreter related to .venv
+* python interpreter related to `.venv`
 
