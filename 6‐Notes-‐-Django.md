@@ -34,7 +34,22 @@ Initialize a new Django project in the current directory:
 django-admin startproject communiche .
 ```
 
+## 5. Run the Development Server
 
+Start the built-in Django development server to test your API:
+
+```bash
+python manage.py runserver
+```
+
+## 6. Create a Superuser (Optional)
+This step is optional but recommended for managing user accounts in Django's admin interface:
+
+```bash
+python manage.py createsuperuser
+```
+
+Follow the prompts to create a superuser with a username, email address, and password. You'll use these credentials to log in to the admin panel (usually at `http://127.0.0.1:8000/admin/`).
 
 
 
