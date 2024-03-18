@@ -54,8 +54,8 @@ Follow the prompts to create a superuser with a username, email address, and pas
 Other concepts to consider for development
 * serializers
 * model
-* mysql connection
-* rest_framework response
-* rest_framework decorators
+* `mysql` connection
+* `rest_framework` response
+* `rest_framework` decorators
 * python interpreter related to `.venv`
 
