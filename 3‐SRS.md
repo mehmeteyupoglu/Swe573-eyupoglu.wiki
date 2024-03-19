@@ -15,7 +15,7 @@ The requirements will be based on the following main functionalities
 ## Registration
 
 - FR-1: The user shall be able to register to the system easily with the main credentials: _username_ and _password_
-- FR-2: The user shall be able to enter other optional information like _age, gender, country, phone, short bio_
+- FR-2: The user shall be able to enter other optional information like _age, gender, country, email, phone, short bio_
 - FR-3: The user shall be able to delete their account and information
 
 ## Authentication
