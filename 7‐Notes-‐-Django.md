@@ -49,6 +49,9 @@ This step is optional but recommended for managing user accounts in Django's adm
 python manage.py createsuperuser
 ```
 
+## 7. Endpoint creation
+Endpoints are created in `views.py`
+
 Follow the prompts to create a superuser with a username, email address, and password. You'll use these credentials to log in to the admin panel (usually at `http://127.0.0.1:8000/admin/`).
 
 Other concepts to consider for development
