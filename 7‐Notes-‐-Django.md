@@ -1,3 +1,8 @@
+### Tutorials and resources followed
+* [VS Code Django Tutorial](https://code.visualstudio.com/docs/python/tutorial-django#_work-with-data-data-models-and-migrations)
+* [Python Django tutorial for beginners](https://youtu.be/rHux0gMZ3Eg?si=BGP2LTZZznGS2exM)
+* [Django Rest Framework - Build an api from stratch](https://youtu.be/i5JykvxUk_A?si=kUNd2tjQwH8E4pt4)
+
 # Setting Up a Django REST Framework Project
 
 This guide details the steps to establish a Django REST Framework project for building web APIs.
