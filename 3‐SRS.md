@@ -76,7 +76,7 @@ The requirements will be based on the following main functionalities
 - FR-39: The moderators shall be able to view the abuse reports
 - FR-40: The moderators must respond to abuse reports and inform the reporter of the action taken
 
-## Search and Navigation
+## Search and Navigation (To be updated later on)
 
 - FR-41: The user shall search for posts, communities
 - FR-42: The user shall filter by certain categories like post title, post description, post date, community name, community members
