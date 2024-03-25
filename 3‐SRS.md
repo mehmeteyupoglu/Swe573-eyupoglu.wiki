@@ -88,7 +88,7 @@ Based on the provided functional requirements (FRs), here are some potential non
 ### Performance:
 
 - NFR-1: The system response time for common user actions (e.g., login, posting content, joining a community) shall be under 2 seconds to ensure a smooth user experience.
-- NFR-2: The system shall be able to handle a concurrent load of X users without significant performance degradation. (Replace X with a specific number based on your expected user base.)
+- NFR-2: The system shall be able to handle a concurrent load of X users without significant performance degradation. (Decide on X with a specific number based on the customers envisioned system)
 
 ### Scalability:
 
