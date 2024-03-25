@@ -80,3 +80,44 @@ The requirements will be based on the following main functionalities
 
 - FR-41: The user shall search for posts, communities
 - FR-42: The user shall filter by certain categories like post title, post description, post date, community name, community members
+
+## Non-Functional Requirements
+
+Based on the provided functional requirements (FRs), here are some potential non-functional requirements (NFRs) for your community-specific information system:
+
+### Performance:
+
+- NFR-1: The system response time for common user actions (e.g., login, posting content, joining a community) shall be under 2 seconds to ensure a smooth user experience.
+- NFR-2: The system shall be able to handle a concurrent load of X users without significant performance degradation. (Replace X with a specific number based on your expected user base.)
+
+### Scalability:
+
+- NFR-3: The system shall be scalable to accommodate a growing number of users and communities.
+- NFR-4: The system shall be able to integrate with future features and functionalities without major re-architecture.
+
+### Security:
+
+- NFR-5: The system shall implement secure password hashing and storage to protect user credentials.
+- NFR-6: User data shall be encrypted at rest and in transit.
+- NFR-7: The system shall implement measures to prevent unauthorized access, data breaches, and other security vulnerabilities.
+
+### Availability:
+
+- NFR-8: The system shall be highly available and accessible to users 24/7 with minimal downtime.
+- NFR-9: The system shall have a recovery plan in place to address outages and ensure timely system restoration.
+
+### Usability:
+
+- NFR-10: The system interface shall be user-friendly and intuitive for users with varying technical skills.
+- NFR-11: The system shall provide clear and consistent navigation to help users find the information they need.
+- NFR-12: The system shall provide appropriate error messages and instructions to guide users during interactions.
+
+### Maintainability:
+
+- NFR-13: The system code shall be well-documented, modular, and easy to understand for future maintenance and updates.
+- NFR-14: The system shall utilize unit tests and integration tests to ensure code quality and functionality.
+
+### Internationalization:
+
+- NFR-15: The system interface shall be translatable into different languages to accommodate a global user base. (Optional, based on your target audience.)
+
