@@ -1,4 +1,4 @@
-In this page, project requirements and final outcome will be handled. 
+In this page, project requirements and final outcome will be handled. Also, some of the requirements have been abandoned and the reason for this will be explained here.
 
 ## Registration
 
