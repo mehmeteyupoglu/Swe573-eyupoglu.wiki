@@ -19,15 +19,15 @@ In this page, project requirements and final outcome will be handled. Also, some
 - ~FR-9: The user shall be able to get invitations in their profile~
 - ~FR-10: The user shall be able to accept/decline invitations~
 - ~FR-11: The community must have either public or private~
-- FR-12: Private communities shall not expose the names of community members, posts, comments.
-- FR-13: Private communities shall display title, description, number of community members, creation date, last active
+- ~FR-12: Private communities shall not expose the names of community members, posts, comments.(abandoned/modified)~
+- ~FR-13: Private communities shall display title, description, number of community members, creation date, last active (abandoned/modified)~
 
 ## Joining and Leaving a Community
 
 - ~FR-14: If the community is private, the join request for a user shall be sent to the moderator~
 - ~FR-15: Moderator shall approve or decline join requests~
-- FR-16: Moderator shall be notified via email about the pending requests
-- FR-17: If there are pending requests for over a week, then they shall be approved automatically
+- ~FR-16: Moderator shall be notified via email about the pending requests (abandoned/modified)~
+- ~FR-17: If there are pending requests for over a week, then they shall be approved automatically~
 - ~FR-18: The user shall be able to leave a community as they wish~
 
 ## Community Moderation
@@ -52,10 +52,10 @@ In this page, project requirements and final outcome will be handled. Also, some
 ## Content Display
 
 - ~FR-32: The user shall see random posts from communities available in the system on the first login~
-- FR-33: The user shall be prompted to be a part of the community or post content on the first login
+- ~FR-33: The user shall be prompted to be a part of the community or post content on the first login~ (modified: user exposed to random posts/communities)
 - ~FR-34: The user shall see random communities with the number of members indicated~
 - ~FR-35: The user shall see a blend of most active and most recent communities~
-- FR-36: The user shall be able to filter communities by most crowded, most recent, recently active, private/public, etc.
+- ~FR-36: The user shall be able to filter communities by most crowded, most recent, recently active, private/public, etc.~ (duplicate, see. FR-41)
 - ~FR-37: Upvoting and downvoting shall be active for posts~
 
 ## Abuse Report
