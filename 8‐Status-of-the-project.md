@@ -33,7 +33,7 @@ In this page, project requirements and final outcome will be handled. Also, some
 ## Community Moderation
 
 - ~FR-19: The user must be the owner of the community they created~
-- FR-20: The user must transfer ownership before they delete their account
+- ~FR-20: The user must transfer ownership before they delete their account~
 - ~FR-21: The owner and the moderator shall be able to remove a community member if the community member does not comply with the community rules~
 - ~FR-22: The owner and the moderator shall be able to assign a moderator role to various members~
 - ~FR-23: If the user is the only member of the community, then they shall be able to delete the community~
